@@ -132,7 +132,7 @@
     else if (roll < 0.18) kind = 'star';
     var size = kind === 'star' ? 30 : rand(30, 44);
     var col = Math.floor(Math.random() * COLORS.length);
-    var speed = rand(55, 95) + level * 14 + Math.min(90, spawned * 0.35);
+    var speed = rand(42, 68) + level * 10 + Math.min(70, spawned * 0.25);
     tiles.push({ x: rand(50, W - 50), y: -30, size: size, vy: speed, vx: rand(-18, 18), col: col, kind: kind, rot: rand(0, Math.PI), vr: rand(-0.6, 0.6), wob: rand(0, Math.PI * 2) });
   }
   function fire() {
